@@ -6,7 +6,7 @@
 
 ## What it does
 
-- **Players and staff:** CA, PA, attributes, positions, nationality, injuries, morale and reputation
+- **Players and staff:** CA, PA, attributes, positions, nationality, injuries, condition, morale and reputation
 - **Contracts:** wages, value, dates, release clauses, renewals and immediate transfers
 - **Loans:** loan a player to any club you choose, for up to 5 years, using the game's own loan routine
 - **Status and unhappiness:** squad role, transfer listing, and the reasons a player is unhappy, which you can clear
@@ -67,6 +67,10 @@ To report a bug, please tell me the tab, what you did and what you expected, and
 This is a free fan project, not affiliated with Sports Interactive or the owners of the Championship Manager brand.
 
 ## Changelog
+
+**1.2**
+
+- New: 100% Condition button for a single player (General tab).
 
 **1.1**
 
