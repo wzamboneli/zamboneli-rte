@@ -6,7 +6,7 @@
 
 ## What it does
 
-- **Players and staff:** CA, PA, attributes, positions, morale and reputation
+- **Players and staff:** CA, PA, attributes, positions, nationality, injuries, morale and reputation
 - **Contracts:** wages, value, dates, release clauses, renewals and immediate transfers
 - **Loans:** loan a player to any club you choose, for up to 5 years, using the game's own loan routine
 - **Status and unhappiness:** squad role, transfer listing, and the reasons a player is unhappy, which you can clear
@@ -68,4 +68,11 @@ This is a free fan project, not affiliated with Sports Interactive or the owners
 
 ## Changelog
 
-1.0 - first public test version
+**1.1**
+
+- Fixed: nationality changes were not saved. Both nationality fields now show the game's list of nations and filter as you type.
+- New: Heal Injury button for a single player (General tab). Before, you could only heal the whole squad.
+
+**1.0**
+
+- First public test version
