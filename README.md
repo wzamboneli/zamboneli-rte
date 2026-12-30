@@ -1,12 +1,33 @@
 # Zamboneli RTE
 
-**Zamboneli RTE** is a free real-time editor for Championship Manager 01/02. It changes players, contracts, clubs and prize money while the game is running, and its Coach Room helps you follow and plan your team. In English or Portuguese.
+**Zamboneli RTE** is a free real-time editor for Championship Manager 01/02. It changes players, contracts, clubs and prize money while the game is running, and it brings something new to the game: the **Coach Room**. In English or Portuguese, with a full instruction manual.
+
+**Version 2.0 is a stable release. The project is still active: more fixes and updates will come.**
+
+[Website](https://wzamboneli.github.io/zamboneli-rte/) | [Download](https://github.com/wzamboneli/zamboneli-rte/releases/latest) | [Instruction manual](https://wzamboneli.github.io/zamboneli-rte/tutorial-en.html)
 
 **BACK UP FIRST:** this tool changes the running game's memory, and those changes go into your save when you save the game. Always save under another name before using it. It does not modify cm0102.exe or the original database files.
 
-## What it does
+## The Coach Room
 
-- **Coach Room:** a separate, read-only window to follow and plan your team: season, contracts, offers, player progress charts, training, tactics, market, scouts and who to loan out
+The Coach Room is what sets Zamboneli RTE apart. As far as we know, no other CM 01/02 tool has anything like it: a complete staff room for your club, in its own window, reading your save while you play. It answers the questions the game leaves to you:
+
+- Who should I loan out, and to which club?
+- Would this player actually come to my club?
+- Which of my tactics suits this squad best?
+- Is my youngster still improving, and is his training right?
+- Which players could I sign because they are not protected?
+
+It has 11 pages: dashboard, season, contracts, offers, player, compare, training, tactics, market, scouts and loan out. It only reads the game, so it never changes your save, and potential stays hidden unless you ask for it.
+
+![Coach Room: season](images/coach-season.png)
+
+![Coach Room: who to loan out](images/coach-loan-out.png)
+
+![Coach Room: offers](images/coach-offers.png)
+
+## What the editor does
+
 - **Players and staff:** CA, PA, attributes, positions, nationality, injuries, condition, morale and reputation
 - **Contracts:** wages, value, dates, release clauses, renewals, immediate transfers and signing players without a club
 - **Loans:** loan a player to any club you choose, for up to 5 years, using the game's own loan routine; end, extend or change a loan
@@ -23,13 +44,7 @@
 - Automatic fix for the ghost goal shown in the 91st minute
 - Game speed control, and amounts in GBP, EUR, USD or BRL
 
-## Screenshots
-
-![Coach Room: season](images/coach-season.png)
-
-![Coach Room: offers](images/coach-offers.png)
-
-![Coach Room: who to loan out](images/coach-loan-out.png)
+## Screenshots of the editor
 
 ![Worldwide player search](images/scout.png)
 
@@ -56,7 +71,9 @@ There is nothing to install.
 1. Click Connect / Reload.
 1. Make your changes, click that tab's save button, then save the game.
 
-The ZIP includes a full tutorial with pictures (Tutorial-EN.html).
+## Instruction manual
+
+A full illustrated instruction manual comes with the program, in English and Portuguese. Open `Tutorial-EN.html` in the program folder, or [read it online](https://wzamboneli.github.io/zamboneli-rte/tutorial-en.html).
 
 ## Updating
 
@@ -66,9 +83,8 @@ Extract the new version to a new folder. Copy the `.json` files next to the old 
 
 https://github.com/wzamboneli/zamboneli-rte/releases
 
-## Please help test
+## Good to know
 
-- The Coach Room was tested for longer with the Coalizão patch than with the original 3.9.68 game. It works in both, and reports are very welcome.
 - Growth, training and "worth selling" are estimates. The game draws player progress at random.
 - League prize money by final position and cup prizes have not been confirmed in a full season yet. TV money has been confirmed in game.
 - The program has no paid digital signature and edits another program's memory, so Windows or your antivirus may show a warning. Scan it first if you are unsure.
